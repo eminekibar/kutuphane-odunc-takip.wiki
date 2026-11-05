@@ -72,13 +72,6 @@ mkdir KutuphaneOdunc\wwwroot\data, KutuphaneOdunc.Tests\Data
 - `KutuphaneOdunc\wwwroot\data`: Uygulamanın veri dosyası burada duracak. `wwwroot` içindeki dosyalar tarayıcıya olduğu gibi gönderiliyor. Uygulama çalışırken dosyaya `data/books.json` adresinden erişilebilecek. #6'da yazılacak `BookService`, dosyayı HttpClient ile bu adresten okuyacak.
 - `KutuphaneOdunc.Tests\Data`: Veriyle ilgili testler burada duracak.
 
-```powershell
-Copy-Item ..\taslak\3-books-json\books.json KutuphaneOdunc\wwwroot\data\
-Copy-Item ..\taslak\3-books-json\BooksJsonTests.cs KutuphaneOdunc.Tests\Data\
-```
-
-Hazırlanan iki dosya ilgili klasörlere kopyalandı. `..` bir üst klasör demek. Taslaklar repo klasörünün dışında, `ileri-web\taslak\` altında duruyordu.
-
 ## 3. Test projesinin books.json'u görmesi
 
 Testler `books.json`'u okuyabilmek için dosyanın nerede olduğunu bilmeli. Ama testler çalışırken bulunulan klasör `KutuphaneOdunc.Tests\bin\Debug\net8.0\`. Burası uygulamanın klasöründen çok uzakta.
@@ -169,30 +162,3 @@ Başarılı!  - Başarısız:     0, Başarılı:    12, Atlanan:     0, Toplam:
 ```
 
 Dosyada 8 test metodu var ama toplam 12 test çalıştı. Sebebi, `[Theory]` olan testin 5 kez çalışması: 7 + 5 = 12.
-
-## 6. Commit, push ve PR
-
-```powershell
-git add .
-```
-
-Bu komut iki uyarı verdi:
-
-```
-warning: in the working copy of '...BooksJsonTests.cs', LF will be replaced by CRLF the next time Git touches it
-warning: in the working copy of '...books.json', LF will be replaced by CRLF the next time Git touches it
-```
-
-Bu bir hata değil. Satır sonları işletim sistemine göre farklı yazılıyor: Windows'ta iki karakter (CRLF), Linux ve macOS'ta tek karakter (LF). Taslak dosyalar LF ile yazılmıştı. Windows'taki git, repoda satır sonlarını tek tip tutmak için bu dosyalar bir sonraki çıkışta CRLF'e çevrileceğini bildiriyor. Dosyaların içeriği değişmiyor.
-
-```powershell
-git commit -m "feat: books.json ve veri doğrulama testleri eklendi"
-git push -u origin feature/3-books-json
-gh pr create --base main --title "books.json verisi" --body "Closes #3"
-```
-
-Commit'e 3 dosya girdi: `books.json`, `BooksJsonTests.cs` ve test projesinin `.csproj` dosyası. PR **#25** numarasıyla açıldı.
-
-## 7. Merge
-
-#2'de `main` için koyduğumuz kural (`main-koruma`), PR'ın merge edilmesi için bir onay istiyor. GitHub'da kimse kendi açtığı PR'ı onaylayamıyor. Bu yüzden PR'ı açan kişi tek başına merge edemiyor, diğer ekip üyesinin incelemesi gerekiyor.
