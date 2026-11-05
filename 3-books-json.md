@@ -1,6 +1,6 @@
 # 3 - books.json Verisi
 
-İlgili issue: #3 · Branch: `feature/3-books-json` · PR: #25
+İlgili issue: #3 · PR: #25
 
 Bu sayfada uygulamanın kitap verisini (`books.json`) nasıl hazırladığımızı ve bu dosyanın kurallara uyduğunu otomatik kontrol eden testleri anlatıyoruz.
 
@@ -48,20 +48,9 @@ Kitapların bir kısmı, ödevdeki kuralların arayüzde denenebilmesi için bil
 | Türkçe harfler (İ, ı, ş, ğ) | B010 *İstanbul'da Son Vapur*, B011 yazarı *Defne Işıkhan* | Aramada büyük-küçük harf dönüşümü denensin. Örneğin "istanbul" araması "İstanbul"u bulmalı |
 | Uzun kitap adı (64 karakter) | B011 | Kitap kartında uzun adın taşmadığı görülsün |
 
-`coverUrl` alanı her kitap için `images/<id>.svg` şeklinde. Bu görseller #4'te hazırlanacak. O zamana kadar uygulamada kapaklar kırık görünüyor.
+`coverUrl` alanı her kitap için `images/<id>.svg` şeklinde. Bu görseller [[4 - Kapak Görselleri|4-kapaklar]] sayfasında anlatılan scriptle üretildi.
 
-## 1. Branch açma
-
-```powershell
-cd C:\Users\eminekibar\Desktop\ileri-web\kutuphane-odunc-takip
-git checkout main
-git pull
-git checkout -b feature/3-books-json
-```
-
-`main` zaten günceldi ("Already up to date"). Branch güncel `main`'in üzerinden açıldı.
-
-## 2. Klasörleri oluşturma ve dosyaları yerleştirme
+## 1. Dosyaların yeri
 
 ```powershell
 mkdir KutuphaneOdunc\wwwroot\data, KutuphaneOdunc.Tests\Data
@@ -72,7 +61,7 @@ mkdir KutuphaneOdunc\wwwroot\data, KutuphaneOdunc.Tests\Data
 - `KutuphaneOdunc\wwwroot\data`: Uygulamanın veri dosyası burada duracak. `wwwroot` içindeki dosyalar tarayıcıya olduğu gibi gönderiliyor. Uygulama çalışırken dosyaya `data/books.json` adresinden erişilebilecek. #6'da yazılacak `BookService`, dosyayı HttpClient ile bu adresten okuyacak.
 - `KutuphaneOdunc.Tests\Data`: Veriyle ilgili testler burada duracak.
 
-## 3. Test projesinin books.json'u görmesi
+## 2. Test projesinin books.json'u görmesi
 
 Testler `books.json`'u okuyabilmek için dosyanın nerede olduğunu bilmeli. Ama testler çalışırken bulunulan klasör `KutuphaneOdunc.Tests\bin\Debug\net8.0\`. Burası uygulamanın klasöründen çok uzakta.
 
@@ -90,7 +79,7 @@ Bunun için `KutuphaneOdunc.Tests.csproj` dosyasına, son `</Project>` satırın
 
 Böylece verinin tek bir kopyası var. `books.json` değiştiğinde testler bir sonraki derlemede otomatik olarak yeni halini kontrol ediyor.
 
-## 4. Doğrulama testleri
+## 3. Doğrulama testleri
 
 `KutuphaneOdunc.Tests\Data\BooksJsonTests.cs` dosyası, `books.json`'un ödevin kurallarına uyduğunu kontrol ediyor. Biri dosyayı yanlışlıkla bozarsa, örneğin bir kitabı silip sayıyı 15'in altına düşürürse ya da mevcut kopyayı toplamdan büyük yazarsa, test başarısız oluyor. CI her PR'da testleri çalıştırdığı için hata `main`'e girmeden yakalanıyor.
 
@@ -115,7 +104,7 @@ public class BooksJsonTests
 
 - `System.Text.Json`: .NET'in hazır JSON kütüphanesi.
 - `namespace`: Sınıfın ait olduğu ad alanı. Klasör yapısıyla aynı tutuluyor.
-- `BooksPath`: Dosyanın tam yolu. `AppContext.BaseDirectory`, testin çalıştığı klasör (`bin\Debug\net8.0\`). Dosya 3. adımdaki ayar sayesinde buradaki `TestData` klasöründe bulunuyor.
+- `BooksPath`: Dosyanın tam yolu. `AppContext.BaseDirectory`, testin çalıştığı klasör (`bin\Debug\net8.0\`). Dosya 2. adımdaki ayar sayesinde buradaki `TestData` klasöründe bulunuyor.
 - `LoadBooks()`: Dosyayı okuyup her kitabı bir liste elemanına çeviren yardımcı metot.
   - `JsonDocument.Parse` metni JSON olarak çözümlüyor.
   - `EnumerateArray()` listedeki her elemanı tek tek dolaşıyor.
@@ -149,7 +138,7 @@ Testlerde kullanılan xUnit ifadeleri:
 
 Test metotlarının adları alt çizgiyle yazılmış bir cümle. Test başarısız olduğunda çıktıda bu ad görünüyor ve neyin bozulduğu doğrudan okunabiliyor.
 
-## 5. Testleri çalıştırma
+## 4. Testleri çalıştırma
 
 ```powershell
 dotnet test
