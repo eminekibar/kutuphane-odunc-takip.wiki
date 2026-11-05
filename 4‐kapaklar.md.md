@@ -4,7 +4,7 @@
 
 `books.json`'daki her kitabın `coverUrl` alanı `images/B001.svg` gibi bir dosyayı gösteriyor. Bu sayfada bu görselleri nasıl ürettiğimizi ve varlıklarını kontrol eden testleri anlatıyoruz.
 
-![Kapak önizlemesi](images/4-kapaklar-onizleme.png)
+<img width="1700" height="500" alt="4-kapaklar-onizleme" src="https://github.com/user-attachments/assets/8c44b9f9-01e0-4f59-8714-5cd841288b50" />
 
 ## Görseller neden bir scriptle üretiliyor?
 
