@@ -7,4 +7,6 @@
 - [[4 - Kapak Görselleri|4-kapaklar]]
 - [[5 - Modeller ve Doğrulama|5-model-ve-dogrulama]]
 - [[6 - Servisler|6-servisler]]
+- [[7 - LibraryState API ve Kural Testleri|7-librarystate-api]]
 - [[9 - Layout ve Menü|9-layout-menu]]
+- [[10 - BookCard ve BookList|10-kitap-listesi]]
