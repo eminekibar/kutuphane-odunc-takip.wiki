@@ -23,6 +23,7 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]: Üç ekran genişliğinde ve klavyeyle kontrol, Lighthouse ölçümü, taşma ve odak düzeltmeleri
 - [[18 - Uçtan Uca Testler|18-e2e-testler]]: Ödevdeki kuralların Playwright ile gerçek tarayıcıda otomatik test edilmesi ve CI'daki e2e job'ı
 - [[39 - Profil Sayfası|39-profil]]: Bu tarayıcıya ait profil, baş harfli avatar, sayfa içi silme onayı ve menü linki
+- [[40 - Sol Menüde Profil Alanı|40-menu-profil-alani]]: Menünün altında baş harfli avatar ve ad, profil kaydedilince kendiliğinden güncellenmesi
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]: Profil varsa ödünç formunun dolu açılması, yoksa profil oluşturma notu
 - [[42 - Kayıtlarda Kişi Bilgisi ve Filtre|42-kayit-kisi-filtresi]]: Kayıt kartında ödünç alan kişi ve profil e-postasına göre "Sadece benim kayıtlarım" filtresi
 - [[43 - Bildirim Sistemi|43-toast-bildirim]]: İşlem sonuçlarını köşede kısa süre gösteren bildirimler, kendiliğinden kapanma ve erişilebilirlik

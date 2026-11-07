@@ -20,6 +20,7 @@
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]
 - [[18 - Uçtan Uca Testler|18-e2e-testler]]
 - [[39 - Profil Sayfası|39-profil]]
+- [[40 - Sol Menüde Profil Alanı|40-menu-profil-alani]]
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]
 - [[42 - Kayıtlarda Kişi Bilgisi ve Filtre|42-kayit-kisi-filtresi]]
 - [[43 - Bildirim Sistemi|43-toast-bildirim]]
