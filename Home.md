@@ -22,3 +22,4 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[16 - /my-loans Sayfası|16-my-loans]]: Ödünç kayıtları sayfası, uzatma ve iade işlemleri, Güncel / Geçmiş bölümleri
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]: Üç ekran genişliğinde ve klavyeyle kontrol, Lighthouse ölçümü, taşma ve odak düzeltmeleri
 - [[39 - Profil Sayfası|39-profil]]: Bu tarayıcıya ait profil, baş harfli avatar, sayfa içi silme onayı ve menü linki
+- [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]: Profil varsa ödünç formunun dolu açılması, yoksa profil oluşturma notu
