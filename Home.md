@@ -34,3 +34,4 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[48 - Benzer Kitaplar|48-benzer-kitaplar]]: Kitap detayında aynı kategoriden en fazla 4 kitap, BookCard'ın tekrar kullanılması, sayfa değişmeden kitap değişince kaydırma ve odak
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]: Kitap listesinde ada, yazara, yıla ve kopyaya göre sıralama, Türk alfabesi sırası, "Sadece ödünç alınabilir olanlar"
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme
+- [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]: axe'nin bulduğu WCAG 2.5.3 (Label in Name) hatası, aria-label yerine görünmeyen önek
