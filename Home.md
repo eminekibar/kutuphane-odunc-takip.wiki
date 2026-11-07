@@ -20,3 +20,4 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[14 - /books Sayfası|14-kitaplar-sayfasi]]: Kitap listesi sayfası, verinin yüklenmesi ve hata durumu
 - [[15 - /books/{id} Sayfası|15-book-detail-page]]: Kitap detay sayfası, ödünç alma formu ve sonucu, bulunamayan kitap
 - [[16 - /my-loans Sayfası|16-my-loans]]: Ödünç kayıtları sayfası, uzatma ve iade işlemleri, Güncel / Geçmiş bölümleri
+- [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]: Üç ekran genişliğinde ve klavyeyle kontrol, Lighthouse ölçümü, taşma ve odak düzeltmeleri

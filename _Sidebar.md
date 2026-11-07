@@ -17,3 +17,4 @@
 - [[14 - /books Sayfası|14-kitaplar-sayfasi]]
 - [[15 - /books/{id} Sayfası|15-book-detail-page]]
 - [[16 - /my-loans Sayfası|16-my-loans]]
+- [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]
