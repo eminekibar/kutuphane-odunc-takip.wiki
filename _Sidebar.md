@@ -22,4 +22,5 @@
 - [[39 - Profil Sayfası|39-profil]]
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]
 - [[42 - Kayıtlarda Kişi Bilgisi ve Filtre|42-kayit-kisi-filtresi]]
+- [[43 - Bildirim Sistemi|43-toast-bildirim]]
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]

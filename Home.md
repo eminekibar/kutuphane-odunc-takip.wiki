@@ -25,4 +25,5 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[39 - Profil Sayfası|39-profil]]: Bu tarayıcıya ait profil, baş harfli avatar, sayfa içi silme onayı ve menü linki
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]: Profil varsa ödünç formunun dolu açılması, yoksa profil oluşturma notu
 - [[42 - Kayıtlarda Kişi Bilgisi ve Filtre|42-kayit-kisi-filtresi]]: Kayıt kartında ödünç alan kişi ve profil e-postasına göre "Sadece benim kayıtlarım" filtresi
+- [[43 - Bildirim Sistemi|43-toast-bildirim]]: İşlem sonuçlarını köşede kısa süre gösteren bildirimler, kendiliğinden kapanma ve erişilebilirlik
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme
