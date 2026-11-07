@@ -15,3 +15,4 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[9 - Layout ve Menü|9-layout-menu]]: Sayfa iskeleti, menü, renk ve yazı tipi temeli
 - [[10 - BookCard ve BookList|10-kitap-listesi]]: Kitap kartı ve arama/filtreli kitap listesi bileşenleri
 - [[11 - BookDetails|11-kitap-detay]]: Kitap ayrıntıları ve kurala göre pasifleşen Ödünç Al butonu
+- [[13 - LoanStatus|13-loan-status]]: Ödünç kaydı kartı, durum etiketleri ve kurala göre pasifleşen Uzat / İade Et butonları

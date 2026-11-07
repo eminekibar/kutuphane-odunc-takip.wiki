@@ -12,3 +12,4 @@
 - [[9 - Layout ve Menü|9-layout-menu]]
 - [[10 - BookCard ve BookList|10-kitap-listesi]]
 - [[11 - BookDetails|11-kitap-detay]]
+- [[13 - LoanStatus|13-loan-status]]
