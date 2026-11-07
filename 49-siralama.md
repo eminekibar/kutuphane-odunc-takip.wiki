@@ -1,6 +1,6 @@
 # 49 - Kitap Listesinde Sıralama ve "Sadece Ödünç Alınabilir Olanlar"
 
-İlgili issue: #49 · PR: #64
+İlgili issue: #49 · PR: #64, #72 (ters yönler)
 
 Bu sayfada kitap listesine eklenen sıralama seçimini ve "Sadece ödünç alınabilir olanlar" onay kutusunu anlatıyoruz.
 
@@ -10,7 +10,9 @@ Değişen dosyalar:
 ## Neden?
 
 #10'daki kitap listesinde arama ve kategori filtresi vardı. Kitaplar ise `books.json`'daki sırayla, yani kitap koduna göre diziliyordu. Kullanıcı açısından bu sıranın bir anlamı yoktu. Şimdi kullanıcı:
-- Kitapları ada, yazara, basım yılına ya da mevcut kopya sayısına göre sıralayabiliyor.
+- Kitapları ada, yazara, basım yılına ya da mevcut kopya sayısına göre, iki yönde de sıralayabiliyor.
+
+Issue'da her ölçüt için tek yön yazıyordu (A → Z, yeniden eskiye, çoktan aza). İlk PR'dan sonra ters yönler de eklendi: Z → A, eskiden yeniye, azdan çoğa.
 - Tek tıkla stokta olmayan kitapları gizleyip sadece hemen ödünç alabileceği kitaplara bakabiliyor.
 
 ## Yeni alanlar
@@ -20,9 +22,13 @@ Değişen dosyalar:
     <label for="book-sort">Sıralama</label>
     <select id="book-sort" class="form-select" @bind="sortOrder">
         <option value="@SortTitle">Ada göre (A → Z)</option>
+        <option value="@SortTitleDesc">Ada göre (Z → A)</option>
         <option value="@SortAuthor">Yazara göre (A → Z)</option>
+        <option value="@SortAuthorDesc">Yazara göre (Z → A)</option>
         <option value="@SortYear">Basım yılına göre (yeniden eskiye)</option>
+        <option value="@SortYearAsc">Basım yılına göre (eskiden yeniye)</option>
         <option value="@SortAvailable">Mevcut kopyaya göre (çoktan aza)</option>
+        <option value="@SortAvailableAsc">Mevcut kopyaya göre (azdan çoğa)</option>
     </select>
 </div>
 <div class="filter available-only form-check">
@@ -33,9 +39,13 @@ Değişen dosyalar:
 
 ```csharp
 private const string SortTitle = "title";
+private const string SortTitleDesc = "title-desc";
 private const string SortAuthor = "author";
+private const string SortAuthorDesc = "author-desc";
 private const string SortYear = "year";
+private const string SortYearAsc = "year-asc";
 private const string SortAvailable = "available";
+private const string SortAvailableAsc = "available-asc";
 
 private string sortOrder = SortTitle;
 private bool availableOnly;
@@ -50,7 +60,7 @@ private bool availableOnly;
 
 Sayfa "Ada göre (A → Z)" seçili açılıyor ve liste baştan ada göre sıralı geliyor.
 
-Seçim kutusunda "Ada göre" yazarken listenin hâlâ `books.json` sırasıyla gelmesi tutarsız olurdu. Ayrıca issue'daki dört seçenek dışında "sırasız" diye beşinci bir seçenek eklemek istemedik.
+Seçim kutusunda "Ada göre" yazarken listenin hâlâ `books.json` sırasıyla gelmesi tutarsız olurdu. Ayrıca "sırasız" diye ayrı bir seçenek eklemek istemedik.
 
 Bunun bir sonucu oldu: kart sırasına bakan iki eski test değişmek zorunda kaldı. Testler ayrıntılı olarak aşağıda.
 
@@ -65,9 +75,13 @@ private List<Book> FilteredBooks
 
         var sorted = sortOrder switch
         {
+            SortTitleDesc => books.OrderByDescending(b => b.Title, TurkishComparer),
             SortAuthor => books.OrderBy(b => b.Author, TurkishComparer),
+            SortAuthorDesc => books.OrderByDescending(b => b.Author, TurkishComparer),
             SortYear => books.OrderByDescending(b => b.PublicationYear),
+            SortYearAsc => books.OrderBy(b => b.PublicationYear),
             SortAvailable => books.OrderByDescending(b => b.AvailableCopies),
+            SortAvailableAsc => books.OrderBy(b => b.AvailableCopies),
             _ => books.OrderBy(b => b.Title, TurkishComparer)
         };
 
@@ -83,8 +97,8 @@ private List<Book> FilteredBooks
 "N kitap listeleniyor" satırı ve "Kitap bulunamadı" mesajı #10'dan beri `FilteredBooks.Count`'a bakıyor. Bu yüzden onay kutusu işaretlenince sayı da kendiliğinden güncelleniyor.
 
 **Kullanılan araçlar:**
-- **`switch` ifadesi:** `sortOrder`'ın değerine göre dört sıralamadan birini seçiyor. `_` "diğer bütün durumlar" demek; ada göre sıralama hem birinci seçenek hem de beklenmeyen bir değer gelirse kullanılan sıra.
-- **`OrderBy` / `OrderByDescending`**: LINQ'in sıralama metotları. Yıl ve kopya sayısı "yeniden eskiye" ve "çoktan aza" olduğu için `Descending`, yani büyükten küçüğe.
+- **`switch` ifadesi:** `sortOrder`'ın değerine göre sekiz sıralamadan birini seçiyor. `_` "diğer bütün durumlar" demek; ada göre sıralama hem birinci seçenek hem de beklenmeyen bir değer gelirse kullanılan sıra.
+- **`OrderBy` / `OrderByDescending`**: LINQ'in sıralama metotları. `OrderBy` küçükten büyüğe (A → Z, eskiden yeniye, azdan çoğa), `OrderByDescending` büyükten küçüğe sıralıyor. Ters yönlerde de aynı Türkçe karşılaştırma kullanılıyor.
 - **`ThenBy`**: Eşitlik olursa ikinci bir sıralama uyguluyor. Aynı yazarın iki kitabı, aynı yıl basılmış iki kitap ya da aynı sayıda kopyası olan iki kitap kendi aralarında ada göre diziliyor. Bu olmasaydı eşit kitapların sırası belirsiz kalırdı: bazen biri, bazen öbürü önde. Hem kullanıcı hem testler için sıranın her seferinde aynı olması gerekiyor.
 
 Onay kutusu `Matches` metodunun başına eklendi:
@@ -193,12 +207,12 @@ Alanların ekran genişliğine göre dizilişi:
 
 ## Testler
 
-`KutuphaneOdunc.Tests/Components/BookListTests.cs` dosyasına 11 bUnit testi eklendi. Örnek kitaplara basım yılları eklendi; mevcut testler bundan etkilenmedi.
+`KutuphaneOdunc.Tests/Components/BookListTests.cs` dosyasına 15 bUnit testi eklendi (ters yönlerin 4'ü sonradan). Örnek kitaplara basım yılları eklendi; mevcut testler bundan etkilenmedi.
 
 | Test | Ne kontrol ediyor |
 |---|---|
 | `Varsayilan_siralama_ada_gore_olmali` | Hiçbir şey seçilmeden liste ada göre, Türk alfabesiyle sıralı: İstanbul'da, Sessiz, Web, Yazılım |
-| `Her_siralama_secenegi_dogru_sirayi_vermeli` (4 kez) | Her seçenek için beklenen sıra. Aynı yazarın ve aynı kopya sayısının kitapları kendi aralarında ada göre |
+| `Her_siralama_secenegi_dogru_sirayi_vermeli` (8 kez) | Sekiz seçeneğin her biri için beklenen sıra. Aynı yazarın ve aynı kopya sayısının kitapları, ters yönlerde de, kendi aralarında ada göre A → Z |
 | `Turkce_alfabe_sirasi_uygulanmali` | "Çiçek, Cam, Şeker, Su" → "Cam, Çiçek, Su, Şeker" |
 | `Noktasiz_I_noktali_I_dan_once_gelmeli` | "İnci, Irmak, Ilık" → "Ilık, Irmak, İnci" |
 | `Sadece_odunc_alinabilir_olanlar_stokta_olmayanlari_gizlemeli` | İşaretlenince kopyası 0 olan kitap gidiyor, "3 kitap listeleniyor" yazıyor; işaret kaldırılınca geri geliyor |
@@ -231,7 +245,7 @@ Kontrol ettikleri şey aynı kaldı: karta tıklanınca doğru kitap bildiriliyo
 
 Uçtan uca testlere (`KatalogTestleri`) 1 test eklendi. Gerçek 18 kitapla şunları kontrol ediyor:
 - Varsayılan sırada ilk kitap "Ağ Güvenliğinin Temelleri". ğ, n'den önce geldiği için "Anadolu'da..."dan önde.
-- Yıla göre sıralamada ilk kitap 2024'te basılmış "Web Uygulamalarında Bileşen Mimarisi", son kitap 2016'da basılmış "Sessiz Kasaba".
+- Eskiden yeniye sıralamada ilk kitap 2016'da basılmış "Sessiz Kasaba", son kitap 2024'te basılmış "Web Uygulamalarında Bileşen Mimarisi". Yeniden eskiye sıralamada tam tersi.
 - Onay kutusu işaretlenince kopyası 0 olan 3 kitap gidiyor ve 15 kitap kalıyor. "Sessiz Kasaba"nın kopyası 0 olduğu için son kitap artık 2017'de basılmış "Rüzgârın Getirdiği Mektuplar".
 
 ```powershell

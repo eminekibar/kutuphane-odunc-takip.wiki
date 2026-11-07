@@ -1,6 +1,6 @@
 # 10 - BookCard ve BookList Bileşenleri
 
-İlgili issue: #10
+İlgili issue: #10 · PR: #31
 
 Bu sayfada kitapların kart olarak listelendiği iki bileşeni anlatıyoruz:
 

@@ -2,6 +2,8 @@
 
 İlgili issue: #45 · PR: #62
 
+> **Sonradan düzeltildi (#69):** Rozet yazının yanında dururken Linux'taki daha geniş yazı tipinde menüye sığmadı ve yazı iki satıra bölündü. Rozet ikonun sağ üst köşesine taşındı. Ayrıntılar: [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]].
+
 Bu sayfada sol menüde "Ödünç Kayıtlarım" linkinin yanında çıkan, iade edilmemiş kayıt sayısını gösteren rozeti anlatıyoruz.
 
 Değişen dosyalar:

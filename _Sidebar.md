@@ -19,6 +19,7 @@
 - [[16 - /my-loans Sayfası|16-my-loans]]
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]
 - [[18 - Uçtan Uca Testler|18-e2e-testler]]
+- [[22 - GitHub Pages Yayını|22-github-pages]]
 - [[39 - Profil Sayfası|39-profil]]
 - [[40 - Sol Menüde Profil Alanı|40-menu-profil-alani]]
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]
@@ -32,3 +33,4 @@
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]
 - [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]
+- [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]]

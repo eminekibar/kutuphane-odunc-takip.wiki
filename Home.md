@@ -22,6 +22,7 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[16 - /my-loans Sayfası|16-my-loans]]: Ödünç kayıtları sayfası, uzatma ve iade işlemleri, Güncel / Geçmiş bölümleri
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]: Üç ekran genişliğinde ve klavyeyle kontrol, Lighthouse ölçümü, taşma ve odak düzeltmeleri
 - [[18 - Uçtan Uca Testler|18-e2e-testler]]: Ödevdeki kuralların Playwright ile gerçek tarayıcıda otomatik test edilmesi ve CI'daki e2e job'ı
+- [[22 - GitHub Pages Yayını|22-github-pages]]: main'e her merge'de uygulamanın GitHub Pages'e otomatik yayınlanması, alt klasör adresi ve sayfa yenileme ayarları
 - [[39 - Profil Sayfası|39-profil]]: Bu tarayıcıya ait profil, baş harfli avatar, sayfa içi silme onayı ve menü linki
 - [[40 - Sol Menüde Profil Alanı|40-menu-profil-alani]]: Menünün altında baş harfli avatar ve ad, profil kaydedilince kendiliğinden güncellenmesi
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]: Profil varsa ödünç formunun dolu açılması, yoksa profil oluşturma notu
@@ -32,6 +33,7 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[46 - Ödünç Kayıtları Özeti|46-odunc-ozeti]]: Ödünç kayıtları sayfasının üstünde Aktif / Gecikmiş / İade edilen sayıları
 - [[47 - Takvime Ekle (.ics)|47-takvime-ekle]]: Teslim günü için takvim dosyası, iCalendar biçimi, UTF-8 ve 75 baytlık satır sınırı, tarayıcıda dosya indirme
 - [[48 - Benzer Kitaplar|48-benzer-kitaplar]]: Kitap detayında aynı kategoriden en fazla 4 kitap, BookCard'ın tekrar kullanılması, sayfa değişmeden kitap değişince kaydırma ve odak
-- [[49 - Sıralama ve Stok Filtresi|49-siralama]]: Kitap listesinde ada, yazara, yıla ve kopyaya göre sıralama, Türk alfabesi sırası, "Sadece ödünç alınabilir olanlar"
+- [[49 - Sıralama ve Stok Filtresi|49-siralama]]: Kitap listesinde ada, yazara, yıla ve kopyaya göre iki yönlü sıralama, Türk alfabesi sırası, "Sadece ödünç alınabilir olanlar"
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme
 - [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]: axe'nin bulduğu WCAG 2.5.3 (Label in Name) hatası, aria-label yerine görünmeyen önek
+- [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]]: Linux yazı tipinde menüye sığmayan rozet ve telefonda 2+1 dizilen özet kutuları; CI'ın yakaladığı hata

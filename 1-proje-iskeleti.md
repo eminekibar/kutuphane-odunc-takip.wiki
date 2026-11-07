@@ -1,6 +1,6 @@
 # 1 - Proje İskeleti
 
-İlgili issue: #1 · Branch: `feature/1-proje-iskeleti`
+İlgili issue: #1 · PR: #23
 
 Bu sayfada geliştirme ortamının kurulmasını ve boş ama çalışan bir Blazor projesinin oluşturulmasını adım adım anlatıyoruz. Komutların hepsi **Windows PowerShell**'de çalıştırıldı.
 

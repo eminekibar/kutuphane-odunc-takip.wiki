@@ -2,6 +2,8 @@
 
 İlgili issue: #46 · PR: #61
 
+> **Sonradan düzeltildi (#69):** Bu sayfadaki CSS (`repeat(3, 1fr)`) koda ilk seferde girmemişti, telefonda kutular 2+1 diziliyordu. Ayrıntılar: [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]].
+
 Bu sayfada "Ödünç Kayıtlarım" sayfasının üstüne eklenen üç kutuluk özeti anlatıyoruz: kaç kayıt aktif, kaç kayıt gecikmiş, kaç kayıt iade edilmiş.
 
 Yeni dosyalar:

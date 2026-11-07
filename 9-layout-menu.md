@@ -1,6 +1,6 @@
 # 9 - Layout ve Menü
 
-İlgili issue: #9
+İlgili issue: #9 · PR: #29
 
 Bu sayfada uygulamanın ortak iskeletini (layout), sol menüyü, renk ve yazı tipi temelini, `/` adresinin yönlendirmesini ve "Sayfa bulunamadı" ekranını anlatıyoruz. Şablondan gelen İngilizce metinlerin hepsi Türkçe yapıldı.
 
