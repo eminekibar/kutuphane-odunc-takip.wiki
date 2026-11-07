@@ -23,9 +23,6 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]: Üç ekran genişliğinde ve klavyeyle kontrol, Lighthouse ölçümü, taşma ve odak düzeltmeleri
 - [[18 - Uçtan Uca Testler|18-e2e-testler]]: Ödevdeki kuralların Playwright ile gerçek tarayıcıda otomatik test edilmesi ve CI'daki e2e job'ı
 - [[39 - Profil Sayfası|39-profil]]: Bu tarayıcıya ait profil, baş harfli avatar, sayfa içi silme onayı ve menü linki
-<<<<<<< HEAD
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]: Profil varsa ödünç formunun dolu açılması, yoksa profil oluşturma notu
-=======
 - [[42 - Kayıtlarda Kişi Bilgisi ve Filtre|42-kayit-kisi-filtresi]]: Kayıt kartında ödünç alan kişi ve profil e-postasına göre "Sadece benim kayıtlarım" filtresi
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme
->>>>>>> 71197f491e47a428c29e5dd37e71c6742af90edc

@@ -20,9 +20,6 @@
 - [[17 - Responsive ve Erişilebilirlik|17-responsive-erisilebilirlik]]
 - [[18 - Uçtan Uca Testler|18-e2e-testler]]
 - [[39 - Profil Sayfası|39-profil]]
-<<<<<<< HEAD
 - [[41 - Ödünç Formunun Profilden Dolması|41-profilden-doldurma]]
-=======
 - [[42 - Kayıtlarda Kişi Bilgisi ve Filtre|42-kayit-kisi-filtresi]]
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]
->>>>>>> 71197f491e47a428c29e5dd37e71c6742af90edc
