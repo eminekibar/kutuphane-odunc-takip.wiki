@@ -31,5 +31,6 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[45 - Menüde Ödünç Rozeti|45-menu-rozeti]]: Menüde iade edilmemiş kayıt sayısı, gecikmede kırmızı; aynı servisin menüyü ve sayfayı birlikte güncellemesi
 - [[46 - Ödünç Kayıtları Özeti|46-odunc-ozeti]]: Ödünç kayıtları sayfasının üstünde Aktif / Gecikmiş / İade edilen sayıları
 - [[47 - Takvime Ekle (.ics)|47-takvime-ekle]]: Teslim günü için takvim dosyası, iCalendar biçimi, UTF-8 ve 75 baytlık satır sınırı, tarayıcıda dosya indirme
+- [[48 - Benzer Kitaplar|48-benzer-kitaplar]]: Kitap detayında aynı kategoriden en fazla 4 kitap, BookCard'ın tekrar kullanılması, sayfa değişmeden kitap değişince kaydırma ve odak
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]: Kitap listesinde ada, yazara, yıla ve kopyaya göre sıralama, Türk alfabesi sırası, "Sadece ödünç alınabilir olanlar"
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme

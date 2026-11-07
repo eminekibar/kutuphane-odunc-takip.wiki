@@ -28,5 +28,6 @@
 - [[45 - Menüde Ödünç Rozeti|45-menu-rozeti]]
 - [[46 - Ödünç Kayıtları Özeti|46-odunc-ozeti]]
 - [[47 - Takvime Ekle (.ics)|47-takvime-ekle]]
+- [[48 - Benzer Kitaplar|48-benzer-kitaplar]]
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]
