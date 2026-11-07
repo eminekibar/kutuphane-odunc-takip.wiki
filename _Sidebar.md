@@ -12,4 +12,6 @@
 - [[9 - Layout ve Menü|9-layout-menu]]
 - [[10 - BookCard ve BookList|10-kitap-listesi]]
 - [[11 - BookDetails|11-kitap-detay]]
+- [[12 - BorrowForm|12-odunc-formu]]
 - [[13 - LoanStatus|13-loan-status]]
+- [[14 - /books Sayfası|14-kitaplar-sayfasi]]
