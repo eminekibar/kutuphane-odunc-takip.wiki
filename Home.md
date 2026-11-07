@@ -30,4 +30,5 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[44 - Teslimi Yaklaşıyor Etiketi|44-teslimi-yaklasiyor]]: Teslimine 3 gün ya da daha az kalan aktif kayıtlarda turuncu etiket ve "X gün kaldı" yazısı
 - [[45 - Menüde Ödünç Rozeti|45-menu-rozeti]]: Menüde iade edilmemiş kayıt sayısı, gecikmede kırmızı; aynı servisin menüyü ve sayfayı birlikte güncellemesi
 - [[46 - Ödünç Kayıtları Özeti|46-odunc-ozeti]]: Ödünç kayıtları sayfasının üstünde Aktif / Gecikmiş / İade edilen sayıları
+- [[49 - Sıralama ve Stok Filtresi|49-siralama]]: Kitap listesinde ada, yazara, yıla ve kopyaya göre sıralama, Türk alfabesi sırası, "Sadece ödünç alınabilir olanlar"
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme
