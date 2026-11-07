@@ -1,1 +1,13 @@
-Welcome to the kutuphane-odunc-takip wiki!
+# Kütüphane Ödünç Takip
+
+İleri Web Programlama dersi vize ödevi: Blazor WebAssembly (.NET 8) ile kütüphane kitap ödünç alma ve takip uygulaması.
+
+Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her sayfada o işte ne yapıldığı, neden öyle yapıldığı, kodun ne yaptığı ve nasıl test edildiği anlatılıyor.
+
+- [[1 - Proje İskeleti|1-proje-iskeleti]]: Geliştirme ortamının kurulması ve boş Blazor projesinin oluşturulması
+- [[2 - CI|2-ci]]: GitHub Actions ile otomatik derleme ve test, `main` branch'ini koruyan kural
+- [[3 - books.json|3-books-json]]: Kitap verisi ve veriyi doğrulayan testler
+- [[4 - Kapak Görselleri|4-kapaklar]]: Kitap kapaklarının scriptle üretilmesi
+- [[5 - Modeller ve Doğrulama|5-model-ve-dogrulama]]: Veri sınıfları, form doğrulama kuralları ve `LoanRules`
+- [[6 - Servisler|6-servisler]]: `BookService`, `LocalStorageService` ve servis kayıtları
+- [[9 - Layout ve Menü|9-layout-menu]]: Sayfa iskeleti, menü, renk ve yazı tipi temeli
