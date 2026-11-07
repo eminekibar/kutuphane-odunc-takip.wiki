@@ -8,5 +8,7 @@
 - [[5 - Modeller ve Doğrulama|5-model-ve-dogrulama]]
 - [[6 - Servisler|6-servisler]]
 - [[7 - LibraryState API ve Kural Testleri|7-librarystate-api]]
+- [[8 - LibraryState İmplementasyonu|8-librarystate]]
 - [[9 - Layout ve Menü|9-layout-menu]]
 - [[10 - BookCard ve BookList|10-kitap-listesi]]
+- [[11 - BookDetails|11-kitap-detay]]

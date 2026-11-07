@@ -11,5 +11,7 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[5 - Modeller ve Doğrulama|5-model-ve-dogrulama]]: Veri sınıfları, form doğrulama kuralları ve `LoanRules`
 - [[6 - Servisler|6-servisler]]: `BookService`, `LocalStorageService` ve servis kayıtları
 - [[7 - LibraryState API ve Kural Testleri|7-librarystate-api]]: `LibraryState`'in metot imzaları ve ödünç kurallarının önceden yazılan testleri
+- [[8 - LibraryState İmplementasyonu|8-librarystate]]: Ödünç alma, uzatma ve iade kurallarının yazılması ve kural testlerinin açılması
 - [[9 - Layout ve Menü|9-layout-menu]]: Sayfa iskeleti, menü, renk ve yazı tipi temeli
 - [[10 - BookCard ve BookList|10-kitap-listesi]]: Kitap kartı ve arama/filtreli kitap listesi bileşenleri
+- [[11 - BookDetails|11-kitap-detay]]: Kitap ayrıntıları ve kurala göre pasifleşen Ödünç Al butonu
