@@ -27,5 +27,6 @@
 - [[44 - Teslimi Yaklaşıyor Etiketi|44-teslimi-yaklasiyor]]
 - [[45 - Menüde Ödünç Rozeti|45-menu-rozeti]]
 - [[46 - Ödünç Kayıtları Özeti|46-odunc-ozeti]]
+- [[47 - Takvime Ekle (.ics)|47-takvime-ekle]]
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]
