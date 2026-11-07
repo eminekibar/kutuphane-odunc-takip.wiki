@@ -34,6 +34,8 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[47 - Takvime Ekle (.ics)|47-takvime-ekle]]: Teslim günü için takvim dosyası, iCalendar biçimi, UTF-8 ve 75 baytlık satır sınırı, tarayıcıda dosya indirme
 - [[48 - Benzer Kitaplar|48-benzer-kitaplar]]: Kitap detayında aynı kategoriden en fazla 4 kitap, BookCard'ın tekrar kullanılması, sayfa değişmeden kitap değişince kaydırma ve odak
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]: Kitap listesinde ada, yazara, yıla ve kopyaya göre iki yönlü sıralama, Türk alfabesi sırası, "Sadece ödünç alınabilir olanlar"
+- [[50 - Bonus Özellikler İçin Kontrol|50-bonus-kontrol]]: Bonus özellikler için uçtan uca senaryo, responsive, klavye ve axe-core testleri, Lighthouse, bulunan hatalar
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]: Formun beyaz kart içinde görünmemesi hatası, scoped CSS'in sebebi ve düzeltme
 - [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]: axe'nin bulduğu WCAG 2.5.3 (Label in Name) hatası, aria-label yerine görünmeyen önek
 - [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]]: Linux yazı tipinde menüye sığmayan rozet ve telefonda 2+1 dizilen özet kutuları; CI'ın yakaladığı hata
+- [[71 - Vazgeç Butonunun Kontrastı|71-vazgec-kontrast]]: axe'nin bulduğu kontrast hatası (WCAG 1.4.3), Bootstrap 5.1'de buton zemini ve :not(:hover)

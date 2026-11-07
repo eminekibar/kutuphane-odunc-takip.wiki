@@ -31,6 +31,8 @@
 - [[47 - Takvime Ekle (.ics)|47-takvime-ekle]]
 - [[48 - Benzer Kitaplar|48-benzer-kitaplar]]
 - [[49 - Sıralama ve Stok Filtresi|49-siralama]]
+- [[50 - Bonus Özellikler İçin Kontrol|50-bonus-kontrol]]
 - [[52 - Ödünç Formu Kart Görünümü|52-odunc-formu-kart]]
 - [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]
 - [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]]
+- [[71 - Vazgeç Butonunun Kontrastı|71-vazgec-kontrast]]
