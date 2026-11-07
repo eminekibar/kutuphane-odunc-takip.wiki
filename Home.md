@@ -18,3 +18,4 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[12 - BorrowForm|12-odunc-formu]]: Ödünç alma formu ve form doğrulama
 - [[13 - LoanStatus|13-loan-status]]: Ödünç kaydı kartı, durum etiketleri ve kurala göre pasifleşen Uzat / İade Et butonları
 - [[14 - /books Sayfası|14-kitaplar-sayfasi]]: Kitap listesi sayfası, verinin yüklenmesi ve hata durumu
+- [[16 - /my-loans Sayfası|16-my-loans]]: Ödünç kayıtları sayfası, uzatma ve iade işlemleri, Güncel / Geçmiş bölümleri
