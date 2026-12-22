@@ -39,3 +39,9 @@ Her issue için bir sayfa var. Sayfalar issue numarası sırasıyla dizildi. Her
 - [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]: axe'nin bulduğu WCAG 2.5.3 (Label in Name) hatası, aria-label yerine görünmeyen önek
 - [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]]: Linux yazı tipinde menüye sığmayan rozet ve telefonda 2+1 dizilen özet kutuları; CI'ın yakaladığı hata
 - [[71 - Vazgeç Butonunun Kontrastı|71-vazgec-kontrast]]: axe'nin bulduğu kontrast hatası (WCAG 1.4.3), Bootstrap 5.1'de buton zemini ve :not(:hover)
+
+## Final
+
+Final ödevinde uygulama Blazor Web App, EF Core (SQLite) ve ASP.NET Core Identity ile sunucu tarafına taşınıyor.
+
+- [[77 - Blazor Web App'e Geçiş|77-blazor-web-app]]: WebAssembly'den Blazor Web App'e geçiş, yeni klasör yapısı, ön render'ın neden kapalı olduğu, hesap sayfalarının statik render'ı, uçtan uca testlerin sunucuyu başlatması

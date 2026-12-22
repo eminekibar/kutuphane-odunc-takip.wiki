@@ -36,3 +36,7 @@
 - [[67 - Profil Linkinin Erişilebilir Adı|67-profil-link-adi]]
 - [[69 - Menüdeki Rozet ve Özet Kutuları|69-menu-ozet-gorunum]]
 - [[71 - Vazgeç Butonunun Kontrastı|71-vazgec-kontrast]]
+
+**Final**
+
+- [[77 - Blazor Web App'e Geçiş|77-blazor-web-app]]
