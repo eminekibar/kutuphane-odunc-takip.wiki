@@ -41,3 +41,4 @@
 
 - [[77 - Blazor Web App'e Geçiş|77-blazor-web-app]]
 - [[78 - Veri Modeli ve EF Core|78-veri-modeli]]
+- [[79 - Örnek Veri ve Deneme Hesapları|79-seed]]

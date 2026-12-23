@@ -46,3 +46,4 @@ Final ödevinde uygulama Blazor Web App, EF Core (SQLite) ve ASP.NET Core Identi
 
 - [[77 - Blazor Web App'e Geçiş|77-blazor-web-app]]: WebAssembly'den Blazor Web App'e geçiş, yeni klasör yapısı, ön render'ın neden kapalı olduğu, hesap sayfalarının statik render'ı, uçtan uca testlerin sunucuyu başlatması
 - [[78 - Veri Modeli ve EF Core|78-veri-modeli]]: tablolar ve ilişkiler, kaydın kullanıcıya bağlanması, filtreli tekil indeks, saklanan `AvailableCopies`, `LoanDates`, `IDbContextFactory`
+- [[79 - Örnek Veri ve Deneme Hesapları|79-seed]]: Uygulama açılırken eklenen roller, hesaplar, kitaplar ve ödünç kayıtları; tarihlerin neden bugüne göre hesaplandığı, veritabanını sıfırlama
