@@ -72,4 +72,4 @@ Testler örnek veri (#79) yüklenmiş gerçek bir SQLite üzerinde çalışıyor
 
 ## Bilinen eksik
 
-İki üye son kopyayı tam aynı anda isterse ikisi de alabilir. Çözümü #82'de.
+Bu PR'da iki üye son kopyayı tam aynı anda isterse ikisi de alabiliyordu. #82'de çözüldü.
