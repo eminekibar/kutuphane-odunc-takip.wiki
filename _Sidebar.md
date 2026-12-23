@@ -42,5 +42,6 @@
 - [[77 - Blazor Web App'e Geçiş|77-blazor-web-app]]
 - [[78 - Veri Modeli ve EF Core|78-veri-modeli]]
 - [[79 - Örnek Veri ve Deneme Hesapları|79-seed]]
+- [[80 - Oturum Açma ve Rol Bazlı Erişim|80-oturum-roller]]
 - [[81 - LoanService ve İş Kuralı Testleri|81-loan-service]]
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]

@@ -47,5 +47,6 @@ Final ödevinde uygulama Blazor Web App, EF Core (SQLite) ve ASP.NET Core Identi
 - [[77 - Blazor Web App'e Geçiş|77-blazor-web-app]]: WebAssembly'den Blazor Web App'e geçiş, yeni klasör yapısı, ön render'ın neden kapalı olduğu, hesap sayfalarının statik render'ı, uçtan uca testlerin sunucuyu başlatması
 - [[78 - Veri Modeli ve EF Core|78-veri-modeli]]: tablolar ve ilişkiler, kaydın kullanıcıya bağlanması, filtreli tekil indeks, saklanan `AvailableCopies`, `LoanDates`, `IDbContextFactory`
 - [[79 - Örnek Veri ve Deneme Hesapları|79-seed]]: Uygulama açılırken eklenen roller, hesaplar, kitaplar ve ödünç kayıtları; tarihlerin neden bugüne göre hesaplandığı, veritabanını sıfırlama
+- [[80 - Oturum Açma ve Rol Bazlı Erişim|80-oturum-roller]]: Identity'nin ne yaptığı, ad soyad claim'i, erişim tablosu, `[Authorize]` ile servis içindeki kontrolün farkı, çıkışın neden POST olduğu
 - [[81 - LoanService ve İş Kuralı Testleri|81-loan-service]]: Ödünç kurallarının sunucuya taşınması, kullanıcı kimliğinin neden parametre olmadığı, `OperationResult`, `CatalogService`
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]: Yarış durumu, koşullu `UPDATE`, transaction, tekil indeks, neden `lock` kullanılmadığı, yarışı oluşturan testler
