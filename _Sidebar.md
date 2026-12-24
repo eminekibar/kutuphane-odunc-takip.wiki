@@ -45,3 +45,4 @@
 - [[80 - Oturum Açma ve Rol Bazlı Erişim|80-oturum-roller]]
 - [[81 - LoanService ve İş Kuralı Testleri|81-loan-service]]
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]
+- [[84 - /my-loans ve Kayıt Detay Sayfası|84-my-loans]]

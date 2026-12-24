@@ -50,3 +50,4 @@ Final ödevinde uygulama Blazor Web App, EF Core (SQLite) ve ASP.NET Core Identi
 - [[80 - Oturum Açma ve Rol Bazlı Erişim|80-oturum-roller]]: Identity'nin ne yaptığı, ad soyad claim'i, erişim tablosu, `[Authorize]` ile servis içindeki kontrolün farkı, çıkışın neden POST olduğu
 - [[81 - LoanService ve İş Kuralı Testleri|81-loan-service]]: Ödünç kurallarının sunucuya taşınması, kullanıcı kimliğinin neden parametre olmadığı, `OperationResult`, `CatalogService`
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]: Yarış durumu, koşullu `UPDATE`, transaction, tekil indeks, neden `lock` kullanılmadığı, yarışı oluşturan testler
+- [[84 - /my-loans ve Kayıt Detay Sayfası|84-my-loans]]: Kayıtların veritabanından gelmesi, üyenin iade butonunun neden kalktığı, `/my-loans/{kod}` adresi ve erişim reddi
