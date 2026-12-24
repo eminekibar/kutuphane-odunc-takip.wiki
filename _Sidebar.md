@@ -47,4 +47,5 @@
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]
 - [[83 - Kitap Sayfalarının Veritabanına Bağlanması|83-katalog-sayfalari]]
 - [[84 - /my-loans ve Kayıt Detay Sayfası|84-my-loans]]
+- [[85 - Ödünç Yönetimi (/staff/loans)|85-staff-loans]]
 - [[86 - Katalog Yönetimi (/staff/books)|86-staff-books]]

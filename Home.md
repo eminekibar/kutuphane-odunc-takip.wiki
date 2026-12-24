@@ -52,4 +52,5 @@ Final ödevinde uygulama Blazor Web App, EF Core (SQLite) ve ASP.NET Core Identi
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]: Yarış durumu, koşullu `UPDATE`, transaction, tekil indeks, neden `lock` kullanılmadığı, yarışı oluşturan testler
 - [[83 - Kitap Sayfalarının Veritabanına Bağlanması|83-katalog-sayfalari]]: Buton durumunun sayfada hesaplanması, profilden gelen salt okunur form, onay kutusu, E2E'de sınıf başına temiz veritabanı
 - [[84 - /my-loans ve Kayıt Detay Sayfası|84-my-loans]]: Kayıtların veritabanından gelmesi, üyenin iade butonunun neden kalktığı, `/my-loans/{kod}` adresi ve erişim reddi
+- [[85 - Ödünç Yönetimi (/staff/loans)|85-staff-loans]]: Görevlinin iade onayı, gecikenler ve bütün kayıtlar, satır içi onay, iki görevli aynı kaydı iade ederse ne olduğu
 - [[86 - Katalog Yönetimi (/staff/books)|86-staff-books]]: Görevlinin kitap eklemesi ve düzenlemesi, kopya kuralı, sayma ve güncellemenin neden aynı transaction'da olduğu, form bileşeninin parametreleri
