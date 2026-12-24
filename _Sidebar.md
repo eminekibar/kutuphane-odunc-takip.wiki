@@ -46,3 +46,4 @@
 - [[81 - LoanService ve İş Kuralı Testleri|81-loan-service]]
 - [[82 - Son Kopya İçin Eşzamanlılık Kontrolü|82-eszamanlilik]]
 - [[84 - /my-loans ve Kayıt Detay Sayfası|84-my-loans]]
+- [[86 - Katalog Yönetimi (/staff/books)|86-staff-books]]
